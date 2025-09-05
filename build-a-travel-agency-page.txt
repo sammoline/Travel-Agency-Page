@@ -1,0 +1,48 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gavo Travel Agency</title>
+  <meta name="description" content="Book unforgettable group travels and private tours with Gavo Travel Agency. Explore packages and top itineraries worldwide.">
+</head>
+<body>
+  <h1>Explore Our Travel Destinations</h1>
+  <p>At Gavo Travels, we curate unforgettable journeys — whether you love lively group adventures or private, tailored escapes.</p>
+
+  <h2>Packages</h2>
+  <p>Choose a travel experience that fits your style. We offer curated packages for every type of traveler.</p>
+  <ul>
+    <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li>
+    <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a></li>
+  </ul>
+
+  <h2>Top Itineraries</h2>
+
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://cdn.freecodecamp.org/curriculum/labs/colosseo.jpg" alt="Colosseum at sunset">
+    </a>
+    <figcaption>Historic Rome Escape</figcaption>
+  </figure>
+
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="Snowy Alps mountains">
+    </a>
+    <figcaption>Alpine Adventure</figcaption>
+  </figure>
+
+  <figure>
+    <a href="https://www.freecodecamp.org/learn" target="_blank">
+      <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="Tropical sea and beach">
+    </a>
+    <figcaption>Coastal Relaxation Retreat</figcaption>
+  </figure>
+</body>
+</html>
+
+
+** end of index.html **
+
